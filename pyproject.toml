@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rust-async-task-scheduler"
+version = "0.1.0"
+description = "Offline Python simulation of Rust async: lazy futures, polling, cooperative scheduling, timeout and cancellation (standard library only)."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[tool.setuptools]
+packages = ["rust_async_task_scheduler"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
